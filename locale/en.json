@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Inspection Balloon Sheet",
+    "description": "Turn CAD-exported mechanical drawing PDFs into a ballooned drawing, an editable Excel inspection sheet, and an A3 print-ready PDF. Balloon numbers match inspection rows with tolerances, gauges, and automatic OK/NG formulas. It is not an OCR reader and does not approve engineering requirements; a qualified engineer must review every transcription before use."
+  }
+}

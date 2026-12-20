@@ -1,0 +1,59 @@
+{
+  "name": "dsh-plugin-inspection-balloon-sheet",
+  "version": "1.0.0",
+  "description": "机械图纸 PDF → 检验气泡图 + Excel 检验表（上图下表/A3 一页）三件套：气泡编号与检验项一一对应，带公差上下限、量具列、检测数据录入与自动 OK/NG 判定。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "lib",
+    "skill",
+    "locale",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/provider.test.mjs tests/pipeline.test.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-skill",
+    "deepseek-harness",
+    "quality-inspection",
+    "first-article-inspection",
+    "balloon-drawing",
+    "mechanical-drawings",
+    "manufacturing"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    }
+  },
+  "author": {
+    "name": "panyuxun",
+    "url": "https://github.com/panyuxun"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/panyuxun/dsh-plugin-inspection-balloon-sheet.git"
+  },
+  "homepage": "https://github.com/panyuxun/dsh-plugin-inspection-balloon-sheet#readme",
+  "bugs": {
+    "url": "https://github.com/panyuxun/dsh-plugin-inspection-balloon-sheet/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4",
+    "node": ">=20"
+  },
+  "dependencies": {},
+  "license": "MIT"
+}
